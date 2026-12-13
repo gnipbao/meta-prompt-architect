@@ -1,4 +1,4 @@
 interface:
   display_name: "元提示词架构师"
-  short_description: "把模糊需求与旧提示词重构为可验证、可直接运行且低幻觉的高质量提示词"
-  default_prompt: "Use $meta-prompt-architect to turn my requirement or existing prompt into a precise, verifiable prompt I can run directly."
+  short_description: "新建、优化或审计提示词，保留原有接口，用失败样例检查修复效果"
+  default_prompt: "请用 $meta-prompt-architect 把我的需求或旧稿整理成可直接使用的提示词，保留我指定的格式和约束。"
